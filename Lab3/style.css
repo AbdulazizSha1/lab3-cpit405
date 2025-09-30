@@ -1,0 +1,7 @@
+.image-preview{
+    border: 30px solid;
+    border-top-color: skyblue;
+    border-right-color: lightpink;
+    border-left-color: #ffefd5;
+    border-bottom-color: lightgreen;
+}
